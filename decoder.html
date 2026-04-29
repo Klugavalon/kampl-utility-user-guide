@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSV Decoder Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- COMMON CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>📊 CSV Decoder – User Guide</h1>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">⬅ Back to Dashboard</a>
+
+<!-- OVERVIEW -->
+<div class="card">
+    <h2>🔍 Overview</h2>
+    <p>
+        The CSV Decoder feature converts raw CSV data into a structured and readable format.
+        It was developed to extract only the required information and present it clearly for users.
+    </p>
+</div>
+
+<!-- PURPOSE -->
+<div class="card">
+    <h2>💡 Purpose</h2>
+    <ul>
+        <li>Convert raw device data into structured information</li>
+        <li>Improve readability and understanding of data</li>
+        <li>Support application processing and display</li>
+    </ul>
+</div>
+
+<!-- DATA FORMAT -->
+<div class="card">
+    <h2>📦 Data Format</h2>
+    <ul>
+        <li>Each data page follows a fixed structure</li>
+        <li>Every page starts with a <b>start indicator</b></li>
+        <li>Ends with an <b>end indicator</b></li>
+        <li>The data in between contains actual information</li>
+    </ul>
+</div>
+
+<!-- CRANE INFO -->
+<div class="card">
+    <h2>🏗️ Crane Information</h2>
+    <p>The first page contains basic crane details:</p>
+    <ul>
+        <li>Crane ID (unique identifier)</li>
+        <li>Crane Name</li>
+        <li>Page Range</li>
+    </ul>
+</div>
+
+<!-- INDEX -->
+<div class="card">
+    <h2>📑 Index Information</h2>
+    <ul>
+        <li>Crane Make</li>
+        <li>Crane Name</li>
+        <li>Crane Type</li>
+        <li>Number of Duties</li>
+        <li>Starting point of duty data</li>
+    </ul>
+</div>
+
+<!-- FALLS -->
+<div class="card">
+    <h2>🪝 Falls Information</h2>
+    <ul>
+        <li>Divided into <b>Main Falls</b> and <b>Jib Falls</b></li>
+        <li>Values are read until a stopping condition</li>
+        <li>Remaining values are filled with defaults</li>
+    </ul>
+</div>
+
+<!-- DUTY CYCLES -->
+<div class="card">
+    <h2>🔁 Duty Cycles</h2>
+
+    <div class="highlight">
+        <p><b>Structure:</b></p>
+        <ul>
+            <li>List of Duties</li>
+            <li>First set of values</li>
+            <li>Second set of values</li>
+        </ul>
+    </div>
+
+    <p>
+        The number of duties is taken from earlier data. 
+        Values are arranged accordingly, and unused spaces are filled with default values.
+    </p>
+</div>
+
+<!-- DUTY TABLE -->
+<div class="card">
+    <h2>📊 Duty Tables</h2>
+    <ul>
+        <li>Duty Number</li>
+        <li>Number of Entries</li>
+        <li>Boom Length</li>
+        <li>Radius Values</li>
+        <li>Capacity Values</li>
+    </ul>
+
+    <div class="highlight">
+        <p>
+            Each duty is processed separately, and the data is structured for better readability.
+        </p>
+    </div>
+</div>
+
+<!-- OUTPUT -->
+<div class="card">
+    <h2>🔄 Final Output</h2>
+    <p>The system generates structured data including:</p>
+    <ul>
+        <li>Crane Information</li>
+        <li>Falls Data</li>
+        <li>Duty Cycles</li>
+        <li>Duty Tables</li>
+    </ul>
+</div>
+
+<!-- NOTES -->
+<div class="card">
+    <h2>⚠️ Important Notes</h2>
+    <div class="warning">
+        <ul>
+            <li>Ensure correct CSV file format</li>
+            <li>Data must follow predefined structure</li>
+            <li>Do not modify raw data manually</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

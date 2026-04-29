@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Image Conversion Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- COMMON CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>🖼️ Image Conversion – User Guide</h1>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">⬅ Back to Dashboard</a>
+
+<!-- OVERVIEW -->
+<div class="card">
+    <h2>🔍 Overview</h2>
+    <p>
+        The Image Conversion feature prepares image data for uploading to the KICS1 display. 
+        It converts image memory files into a format that can be easily transferred and processed by the system.
+    </p>
+</div>
+
+<!-- PURPOSE -->
+<div class="card">
+    <h2>💡 Purpose</h2>
+    <ul>
+        <li>Convert image files into a device-compatible format</li>
+        <li>Enable smooth image upload to the display</li>
+        <li>Handle large image files efficiently</li>
+    </ul>
+</div>
+
+<!-- METHODS -->
+<div class="card">
+    <h2>⚙️ Conversion Methods</h2>
+
+    <h3>1️⃣ Text File Conversion</h3>
+    <p>
+        In this method, a <b>.txt file</b> is uploaded. This file is generated using an image conversion tool.
+    </p>
+
+    <div class="highlight">
+        <h4>📌 Page Identification</h4>
+        <ul>
+            <li>Start indicator: <b>24</b></li>
+            <li>End indicator: <b>23</b></li>
+        </ul>
+        <p>These indicators define a complete page of image data.</p>
+    </div>
+
+    <h3 style="margin-top:15px;">2️⃣ BIN File Conversion</h3>
+    <p>
+        In this method, a <b>.bin file</b> is uploaded. 
+        This file is typically generated using external memory tools.
+    </p>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="card">
+    <h2>🔄 How It Works</h2>
+    <p>
+        The system processes either TXT or BIN files and converts them into 
+        <b>packet text files</b> used for uploading images to the display.
+    </p>
+</div>
+
+<!-- FILE SIZE -->
+<div class="card">
+    <h2>📦 Handling Large File Size</h2>
+    <p>
+        Image files are usually large and cannot be processed in a single transfer due to system limitations.
+    </p>
+
+    <div class="highlight">
+        <h4>📌 Solution</h4>
+        <ul>
+            <li>The output is divided into <b>two packet files</b></li>
+            <li><b>File 1</b></li>
+            <li><b>File 2</b></li>
+        </ul>
+        <p>Each file is clearly labeled for correct processing.</p>
+    </div>
+</div>
+
+<!-- UPLOAD -->
+<div class="card">
+    <h2>📤 Upload Process</h2>
+    <ul>
+        <li>The converted packet files are uploaded to the <b>KICS1 display</b></li>
+        <li>The <b>CSV Upload application</b> is used for this process</li>
+    </ul>
+</div>
+
+<!-- NOTES -->
+<div class="card">
+    <h2>⚠️ Important Notes</h2>
+    <div class="warning">
+        <ul>
+            <li>Select the correct file format (TXT or BIN)</li>
+            <li>Do not interrupt the conversion process</li>
+            <li>Upload both files for complete image transfer</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

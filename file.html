@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>File Upload & Download Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+
+/* GLOBAL */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+    color: #2c3e50;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* HEADINGS */
+.card h2 {
+    margin-bottom: 10px;
+    color: #1e3c72;
+}
+
+/* LIST */
+ul, ol {
+    margin-left: 20px;
+    line-height: 1.7;
+}
+
+/* HIGHLIGHT BOX */
+.highlight {
+    background: #f0f7ff;
+    padding: 15px;
+    border-left: 5px solid #3498db;
+    border-radius: 8px;
+}
+
+/* WARNING BOX */
+.warning {
+    background: #fff4e5;
+    padding: 15px;
+    border-left: 5px solid #f39c12;
+    border-radius: 8px;
+}
+
+/* BACK BUTTON */
+.back {
+    display: inline-block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #3498db;
+    font-weight: 600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📂 File Upload & Download – User Guide</h1>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">⬅ Back to Dashboard</a>
+
+<!-- OVERVIEW -->
+<div class="card">
+    <h2>🔍 Overview</h2>
+    <p>
+        In many organizations, employees need to transfer files between their Laptop/PC and mobile devices. 
+        However, due to security restrictions, direct USB connections are often not allowed.
+    </p>
+    <p>
+        This feature provides a secure way to transfer files without connecting devices directly.
+    </p>
+</div>
+
+<!-- PURPOSE -->
+<div class="card">
+    <h2>💡 Purpose</h2>
+    <ul>
+        <li>Upload files from Laptop/PC to secure storage</li>
+        <li>Access files on mobile devices</li>
+        <li>Transfer files without USB connection</li>
+    </ul>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="card">
+    <h2>⚙️ How It Works</h2>
+    <ul>
+        <li>The organization provides a <b>central storage system</b></li>
+        <li>Users upload files from desktop application</li>
+        <li>A mobile app is used to:</li>
+        <ul>
+            <li>Download files</li>
+            <li>Upload files</li>
+        </ul>
+    </ul>
+</div>
+
+<!-- UPLOAD -->
+<div class="card">
+    <h2>▶️ Steps to Upload File (From PC)</h2>
+    <div class="highlight">
+        <ol>
+            <li>Open the application</li>
+            <li>Select <b>File Upload & Download</b></li>
+            <li>Click <b>Upload File</b></li>
+            <li>Select file from your system</li>
+            <li>Upload to secure storage</li>
+        </ol>
+    </div>
+</div>
+
+<!-- DOWNLOAD -->
+<div class="card">
+    <h2>📥 Steps to Download File (On Mobile)</h2>
+    <div class="highlight">
+        <ol>
+            <li>Open the mobile application</li>
+            <li>Log in with your credentials</li>
+            <li>Go to uploaded files section</li>
+            <li>Select required file</li>
+            <li>Download to your device</li>
+        </ol>
+    </div>
+</div>
+
+<!-- REVERSE -->
+<div class="card">
+    <h2>🔄 Reverse Flow (Mobile to PC)</h2>
+    <p>
+        Files can also be uploaded from the mobile app to storage, 
+        and then downloaded on your Laptop/PC using the desktop application.
+    </p>
+</div>
+
+<!-- NOTES -->
+<div class="card">
+    <h2>⚠️ Important Notes</h2>
+    <div class="warning">
+        <ul>
+            <li>USB connection is restricted due to security policies</li>
+            <li>Always use authorized applications</li>
+            <li>Ensure stable internet connection for smooth transfer</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSV Upload Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>📁 CSV Upload – User Guide</h1>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">⬅ Back to Dashboard</a>
+
+<!-- OVERVIEW -->
+<div class="card">
+    <h2>🔍 Overview</h2>
+    <p>
+        The CSV Upload feature allows you to directly upload a CSV file to the KOP’s display without using ESP. 
+        This helps in quickly transferring configuration or data files to the device.
+    </p>
+</div>
+
+<!-- CONNECTION -->
+<div class="card">
+    <h2>🔌 Hardware Connection</h2>
+    <ul>
+        <li>Connect your Laptop/PC using a <b>USB-to-TTL converter</b></li>
+        <li>Ensure proper wiring:</li>
+        <ul>
+            <li>GND</li>
+            <li>TX</li>
+            <li>RX</li>
+        </ul>
+        <li>Connect wires to the <b>CN4 connector</b> of the KOP’s device</li>
+    </ul>
+</div>
+
+<!-- PRE CONFIG -->
+<div class="card">
+    <h2>⚙️ Pre-Configuration</h2>
+    <div class="highlight">
+        <p>Before uploading, you must enable <b>Write Memory</b> on the device.</p>
+    </div>
+
+    <h3>🛠️ Steps:</h3>
+    <ol>
+        <li>Go to <b>Factory Settings</b></li>
+        <li>Navigate to <b>307 – Write Memory</b></li>
+        <li>Select <b>Baud Rate</b></li>
+        <li>Click <b>Yes</b> to erase data and allow communication</li>
+    </ol>
+</div>
+
+<!-- UPLOAD STEPS -->
+<div class="card">
+    <h2>▶️ Steps to Upload CSV</h2>
+    <div class="highlight">
+        <ol>
+            <li>Open the application</li>
+            <li>Select correct <b>COM Port</b></li>
+            <li>Choose <b>Baud Rate</b></li>
+            <li>Select CSV file</li>
+            <li>Ensure Write Memory is enabled</li>
+            <li>Click <b>Connect / Enter</b></li>
+        </ol>
+    </div>
+</div>
+
+<!-- PROCESS -->
+<div class="card">
+    <h2>📊 Data Transfer Process</h2>
+    <p>
+        Once the upload starts, you will see the progress in percentage.
+        The file is sent page by page, allowing you to track the transfer status.
+    </p>
+</div>
+
+<!-- COMPLETION -->
+<div class="card">
+    <h2>🔄 Completion Behavior</h2>
+    <ul>
+        <li>The device will automatically restart</li>
+        <li>The dashboard will show <b>“Transfer Complete”</b></li>
+    </ul>
+</div>
+
+<!-- NOTES -->
+<div class="card">
+    <h2>⚠️ Important Notes</h2>
+    <div class="warning">
+        <ul>
+            <li>Always verify wiring (GND, TX, RX)</li>
+            <li>Ensure correct COM port and baud rate</li>
+            <li>Do not interrupt the transfer process</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>KAMPL Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+    color: #2c3e50;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+/* GRID LAYOUT */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CARD */
+.main-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #2c3e50;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+/* HOVER */
+.main-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    background: #3498db;
+    color: white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>KAMPL-UTILITY-GUIDE</h1>
+</header>
+
+<div class="container">
+
+<a href="csv-upload.html" class="main-card">📁 CSV Upload</a>
+<a href="rs232.html" class="main-card">📡 RS232 Output</a>
+<a href="file.html" class="main-card">📂 File Transfer</a>
+<a href="bootloader.html" class="main-card">⚙️ Bootloader</a>
+<a href="image.html" class="main-card">🖼️ Image Conversion</a>
+<a href="guest.html" class="main-card">🔐 Guest Login</a>
+<a href="decoder.html" class="main-card">📊 CSV Decoder</a>
+
+</div>
+
+</body>
+</html>

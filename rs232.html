@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RS232 Output Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+
+/* GLOBAL */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+    color: #2c3e50;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* HEADINGS */
+.card h2 {
+    margin-bottom: 10px;
+    color: #1e3c72;
+}
+
+/* LIST */
+ul, ol {
+    margin-left: 20px;
+    line-height: 1.7;
+}
+
+/* HIGHLIGHT BOX */
+.highlight {
+    background: #f0f7ff;
+    padding: 15px;
+    border-left: 5px solid #3498db;
+    border-radius: 8px;
+}
+
+/* WARNING BOX */
+.warning {
+    background: #fff4e5;
+    padding: 15px;
+    border-left: 5px solid #f39c12;
+    border-radius: 8px;
+}
+
+/* BACK BUTTON */
+.back {
+    display: inline-block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #3498db;
+    font-weight: 600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📡 RS232 Output – User Guide</h1>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">⬅ Back to Dashboard</a>
+
+<!-- OVERVIEW -->
+<div class="card">
+    <h2>🔍 Overview</h2>
+    <p>
+        The RS232 Output module allows the system to receive live telematics data from the crane display unit. 
+        This data is transmitted in hexadecimal format and includes parameters such as angle, radius, SWL, lifted weight, and more.
+    </p>
+</div>
+
+<!-- CONNECTION -->
+<div class="card">
+    <h2>🔌 Hardware Connection</h2>
+    <ul>
+        <li>Connect the telematics output wire from the crane display to your Laptop/PC</li>
+        <li>Use a <b>DB9 connector</b> or a <b>BAFO converter</b></li>
+        <li>Ensure the connection is secure before proceeding</li>
+    </ul>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="card">
+    <h2>⚙️ How It Works</h2>
+    <p>
+        Once connected, the device automatically sends a data string every <b>1 second</b>. 
+        This string contains live crane data in hexadecimal format.
+    </p>
+</div>
+
+<!-- STEPS -->
+<div class="card">
+    <h2>▶️ Steps to Use</h2>
+    <div class="highlight">
+        <ol>
+            <li>Open the application</li>
+            <li>Select the correct <b>COM Port</b></li>
+            <li>Choose the <b>Crane Type</b></li>
+            <li>Click on <b>Connect</b></li>
+            <li>Live data will start updating every second</li>
+        </ol>
+    </div>
+</div>
+
+<!-- DATA FLOW -->
+<div class="card">
+    <h2>📊 Data Processing Flow</h2>
+
+    <h3>1. Raw Data Display</h3>
+    <p>The complete hex string is displayed first.</p>
+
+    <h3>2. Byte Segmentation</h3>
+    <p>The string is divided based on parameter size:</p>
+    <ul>
+        <li>Angle → 4 bytes</li>
+        <li>Radius → 4 bytes</li>
+        <li>SWL → 4 bytes</li>
+    </ul>
+
+    <h3>3. Data Conversion</h3>
+    <ul>
+        <li>Converted to Decimal format</li>
+        <li>Converted to ASCII (if required)</li>
+    </ul>
+
+    <h3>4. Tagged Output</h3>
+    <p>Values are displayed with proper labels (Angle, Radius, SWL, etc.).</p>
+</div>
+
+<!-- CRANE SELECTION -->
+<div class="card">
+    <h2>🔄 Crane Type Selection</h2>
+    <p>
+        You can select different crane models from the dropdown menu. 
+        The dashboard will update automatically based on the selected crane type.
+    </p>
+</div>
+
+<!-- NOTES -->
+<div class="card">
+    <h2>⚠️ Important Notes</h2>
+    <div class="warning">
+        <ul>
+            <li>Each crane has a different data structure</li>
+            <li>Some cranes include Tilt and Knuckle Angle</li>
+            <li>Some cranes may not include Angle or other parameters</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

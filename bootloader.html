@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bootloader Conversion Guide</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- COMMON CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>⚙️ Bootloader Conversion – User Guide</h1>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">⬅ Back to Dashboard</a>
+
+<!-- OVERVIEW -->
+<div class="card">
+    <h2>🔍 Overview</h2>
+    <p>
+        The Bootloader Conversion feature is used to prepare firmware files for updating the device. 
+        It converts an input file into a format that can be safely used to update the system software.
+    </p>
+</div>
+
+<!-- PURPOSE -->
+<div class="card">
+    <h2>💡 Purpose</h2>
+    <ul>
+        <li>Enable smooth and reliable firmware updates</li>
+        <li>Convert development output files into a device-compatible format</li>
+        <li>Support firmware updates through the mobile application</li>
+    </ul>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="card">
+    <h2>⚙️ How It Works</h2>
+    <p>
+        A file generated from the development environment is provided as input. 
+        This file contains the program data required for updating the device.
+    </p>
+    <p>
+        The application processes this file and converts it into <b>bootloader packet files</b> 
+        that can be used for firmware updates.
+    </p>
+</div>
+
+<!-- STEPS -->
+<div class="card">
+    <h2>▶️ Steps to Use</h2>
+    <div class="highlight">
+        <ol>
+            <li>Open the application</li>
+            <li>Go to <b>Bootloader Conversion</b> menu</li>
+            <li>Select the input file from development tool</li>
+            <li>Start the conversion process</li>
+            <li>Generated packet files will be created</li>
+        </ol>
+    </div>
+</div>
+
+<!-- USAGE -->
+<div class="card">
+    <h2>📤 Usage of Converted Files</h2>
+    <ul>
+        <li>The generated files are used for <b>firmware updates</b></li>
+        <li>Upload these files using the <b>mobile application</b></li>
+        <li>The mobile app sends data to the device via communication module</li>
+        <li>The device firmware gets updated automatically</li>
+    </ul>
+</div>
+
+<!-- NOTES -->
+<div class="card">
+    <h2>⚠️ Important Notes</h2>
+    <div class="warning">
+        <ul>
+            <li>Always select the correct input file</li>
+            <li>Do not interrupt the conversion process</li>
+            <li>Use authorized tools for uploading firmware</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
